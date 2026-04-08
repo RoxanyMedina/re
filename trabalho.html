@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PROJETO</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height:1.6;
+            margin: 20px;
+            background-color: #f4f4f4;
+        }
+        header {
+            background: #333;
+            color: #fff;
+            padding: 1rem;
+            text-align: center;
+            border-radius: 8px 8px 0 0; /*Bordes redondeados arriba para que combine*/
+            
+        }
+        main {
+            background: #fff;
+            padding: 20px;
+            border-radius: 0 0 8px 8px; /* Bordes redondeados abajo */
+            box-shadow: 0px 4px 8px rgba(0,0,0,0.1);/*Sombra para que se vea profesional*/
+        }
+        /*Estilo para que los botones se vean como botones reales*/
+        button {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+
+        }
+        button:hover {
+            background-color: #0056b3; /*Cambia de color al pasar el mouse*/
+        }
+        .seccion-proyeto{
+            margin-top: 20px;
+            border: 1px solid #ccc;
+            padding: 15px;
+            display: block; /*CAMBIO: De 'none' a 'block' para que se vea*/
+        }
+    </style>
+    
+</head>
+
+<body>
+    
+
+    <header>
+        <h1>Simulação De Produção</h1>
+    </header>
+
+    <main>
+        <h2>Desenvolvimento</h2>
+        <p>Produção Atual: <strong>10 Carros por dia</strong></p>
+
+        <h2>Meta de Produção</h2>
+        <p>15 Carros por dia</p>
+
+        <h2>Condição</h2>
+        <p>Quando a meta de 15 carros for atingida, um LED acenderá</p>
+
+        <h3>Tecnologías Utilizadas:</h3>
+
+        <ul>
+            <li>HTML5 & CSS3</li>
+            <li>Python</li>
+            <li>MySQL</li>
+        </ul>
+
+        <div id="Projeto" class="seção-projeto">
+            <h3>Relatório de Simulação</h3>
+            <div>
+                <h4>1. Código Arduino & Circuito</h4>
+                <a href="arduino.png" target="_blank"><button>Ver Imagem Arduino</button></a>   
+            </div>
+
+            <div>
+                <h4>2. Banco de Dados MySQL</h4>
+                <a href="mysql.png" target="blanck">
+                    <button type="button">Ver Imagem MySQL</button>
+                </a>
+            </div>
+
+            <div>
+                <h4>3. Script Python (Integração)</h4>
+                <a href="python.png" target="_blank">
+                    <button type="button">Ver Imagem Python</button>
+                </a>
+            </div>
+        </div> 
+
+        <hr><h3>Visualização de Produçao</h3>
+        <a href="http://127.0.0.1:5000">
+            <button style="background-color: #28a745;">Ir para página Local (Flask)</button>
+        </a>
+    </main>
+    
+    <footer>
+        <!-- <a href="projeto.html">Ir para Pagina</a> -->
+        <p style="text-align: center; margin-top: 20px;">&copy; 2026  </p>
+    </footer>
+    
+</body>
+</html>
